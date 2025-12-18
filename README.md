@@ -3,11 +3,11 @@
 ## 🚀 The Engineering "Receipt"
 This project demonstrates high-performance systems engineering by turning the browser into a GPU-compute engine. It renders and simulates **10,000 interactive nodes** in real-time using WebGL/WebGPU principles.
 
-**Engineered by [Your Name]**
+**Engineered by Sachin Selvakumar
 
 ---
 
-## ⚡ The Performance Delta (NVIDIA Focus)
+## ⚡ The Performance Delta 
 I implemented two distinct physics integration solvers to demonstrate the trade-off between **Computational Cost** and **Physical Stability**.
 
 | Mode | Max Stable Nodes | Latency (ms) | Jitter % |
